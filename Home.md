@@ -33,6 +33,13 @@ Justifying: Letters of justification & Testimonials
 
 “Media Sponsorship”: backing from folks like USDS, 18F, DHS, DDS, USCIS, USPTO to attend and participate
 
+- NGA / ATO-in-a-day
+- Airforce Kessel Run
+- USGS geologic hazards science center
+  - Linda Lastoka
+- NGTOC national geospatial technical operations center
+
+
 Data Center Optimization Initiative: DCOI
 
 # User research
