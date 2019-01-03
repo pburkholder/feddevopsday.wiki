@@ -18,7 +18,8 @@ Cloud adoption playbooks
 
 # How to ensure/assist participation
 
-Continuing Education Credits: Would more people come if we had CEU credits? If so, what effort is involved in getting those?
+Continuing Education Credits: Would more people come if we had CEU credits? If so, what effort is involved in getting those?:
+- Probably not....
 
 Zero cost: Arranging payment for training/events as a federal employee is a big time sink (at least it is for GSA folks). Would driving the cost to zero help more folks attend?
 
