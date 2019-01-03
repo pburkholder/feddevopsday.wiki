@@ -29,16 +29,24 @@ Cloud adoption playbooks
 
 # Getting word out
 
-“Media Sponsorship”: backing from folks like USDS, 18F, DHS, DDS, USCIS, USPTO to attend and participate
+Sponsorship/participation from influencers:
+* USDS, 18F, DDS, USCIS
+* Data Center Optimization Initiative: DCOI
+* Federal CIO Council
+
+# Government success stories that we should reach out to participate/talk:
 
 - NGA / ATO-in-a-day
 - Airforce Kessel Run
 - USGS geologic hazards science center
   - Linda Lastoka
 - NGTOC national geospatial technical operations center
+- USCIS
+- USPTO
+- NASA (certain small parts)
 
 
-Data Center Optimization Initiative: DCOI
+
 
 # User research
 
