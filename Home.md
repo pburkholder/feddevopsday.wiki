@@ -13,6 +13,10 @@ Success stories - perhaps a panel discussion:
 
 Cloud adoption playbooks
 
+Actually getting a vendor's code shipping to production
+* Laura G
+
+QASP
 
 
 
