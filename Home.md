@@ -36,3 +36,9 @@ Justifying: Letters of justification & Testimonials
 Data Center Optimization Initiative: DCOI
 
 # User research
+
+- DCOI members
+- Cloud Smart members
+- DevOps Today members
+- Federal DevOps Council (whoever they are)
+- 18F DevOps Guild and #dev channel
