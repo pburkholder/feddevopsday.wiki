@@ -32,3 +32,7 @@ Justifying: Letters of justification & Testimonials
 # Getting word out
 
 “Media Sponsorship”: backing from folks like USDS, 18F, DHS, DDS, USCIS, USPTO to attend and participate
+
+Data Center Optimization Initiative: DCOI
+
+# User research
